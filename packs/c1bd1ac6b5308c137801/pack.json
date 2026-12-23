@@ -1,13 +1,13 @@
 {
   "name": "Mapas",
   "icon": "11401aa8fc96aedf3595cc16664f1a04f2659862e51f0129bca2b4e75b3acece",
-  "version": 1,
+  "version": 2,
   "mc": "1.20.1",
   "loader": "fabric",
   "loader_version": "0.19.5",
-  "mrpack": "modpack-v1.mrpack",
-  "mrpack_sha256": "9ea613bc9aea3c086cfe75edebb0512f2dd870b6bb6d5cab034b3a19189577d6",
-  "mrpack_size": 8443092,
+  "mrpack": "modpack-v2.mrpack",
+  "mrpack_sha256": "c36b4fdb1a5dbf41760e09196b54109a4f69237c112c52ba25f4f72ee0596f3f",
+  "mrpack_size": 8458650,
   "soft": [
     "options.txt",
     "servers.dat"
